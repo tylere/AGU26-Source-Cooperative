@@ -1,0 +1,32 @@
+{
+  "name": "foss4g-na-2026-source-cooperative",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "SLIDEV_TARGET=all slidev --open=false",
+    "dev:live": "slidev --open=false --port 3032",
+    "dev:export": "SLIDEV_TARGET=export slidev --open=false --port 3031",
+    "build": "slidev build",
+    "export": "slidev export",
+    "export:static": "node scripts/export-static.mjs",
+    "cache-schedule": "node scripts/cache-schedule.mjs"
+  },
+  "dependencies": {
+    "@alukach/slidev-addon-laser": "^0.1.0",
+    "@alukach/slidev-addon-live-demo": "^0.1.0",
+    "@alukach/slidev-addon-qrcode": "^0.1.0",
+    "@slidev/cli": "^53.0.0",
+    "@slidev/theme-default": "^0.25.0",
+    "slidev-addon-source": "link:../../radiantearth/re-branding/slidev/slidev-theme-source",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@iconify-json/carbon": "^1.2.29",
+    "@iconify-json/ph": "^1.2.2",
+    "@iconify-json/svg-spinners": "^1.2.4",
+    "esbuild": "^0.28.2",
+    "playwright-chromium": "^1.64.1",
+    "pptxgenjs": "^4.0.1",
+    "unocss": "66.11.0"
+  }
+}
