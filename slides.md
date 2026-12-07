@@ -59,7 +59,7 @@ only: export
 
 <p class="eyebrow">AGU Annual Meeting 2026</p>
 
-# Source Cooperative: Data Publishing at Scale
+# Source Cooperative: Making Petabyte-Scale Open Data Findable, Accessible, and Durable for Science
 
 <p class="muted">Tyler Erickson · CTO, Radiant Earth<br>IN21A-07 · Tuesday, 8 December 2026</p>
 
@@ -106,9 +106,11 @@ hideLogomark: true
 
 <p class="eyebrow">The problem</p>
 
-# You are a scientist that created an important dataset.
+# You are a scientist.
 
-<h1 class="mt-8">How do you share it?</h1>
+<h1 class="mt-6">You created an important dataset.</h1>
+
+<h1 class="mt-6">How do you share it?</h1>
 
 </div>
 
@@ -136,7 +138,7 @@ hideLogomark: true
   <span>COPC</span><span>FlatGeobuf</span><span>PMTiles</span>
 </div>
 
-<blockquote class="friends">“Friends don't let friends download large datasets”</blockquote>
+<blockquote class="friends">“Friends don't let friends download large datasets”<cite>— me</cite></blockquote>
 
 </div>
 
@@ -152,6 +154,7 @@ hideLogomark: true
   border: 1px solid var(--src-line-dark); border-radius: 3px; background: var(--src-ink-2);
 }
 .friends { margin-top: 1.75rem; padding-left: 1rem; border-left: 3px solid var(--src-line-dark); font-size: 1.25rem; font-style: italic; line-height: 1.35; }
+.friends cite { display: block; text-align: right; margin-top: .4rem; font-size: .95rem; font-style: normal; opacity: .7; }
 </style>
 
 <!--
@@ -171,7 +174,7 @@ Storing data in the cloud doesn't, on its own, solve geospatial's data problems.
 
 - **Where** do I find it?
 - Can I **reach** it reliably?
-- Will it **still be there**, and still be well governed, next year?
+- Will it **still be there** next year?
 
 <p class="muted">Too often the answer is a one-off bucket, a bespoke API, or one vendor's walled garden.</p>
 
@@ -316,7 +319,7 @@ gdf.groupby("WETLAND_TYPE").ACRES.sum()
 ```
 
 ```bash
-# Or any S3 tool, anonymously
+# Or any S3-compatible tool, anonymously
 aws s3 ls --no-sign-request \
   --endpoint-url https://data.source.coop \
   s3://giswqs/nwi/wetlands/
@@ -341,7 +344,7 @@ The Python example was run Dec 6, 2026; it needs geopandas, pyarrow, fsspec and 
   <div class="stat"><span>Storage</span><b>120 <small>TB</small></b><em>Azure Blob Storage · via AI for Earth</em></div>
   <div class="stat"><span>Storage</span><b>16.7 <small>PB</small></b><em>AWS S3 · via AWS Open Data Program</em></div>
   <h3>Open to consume</h3>
-  <div class="stat"><span>Usage (bytes) · Nov 2026</span><b>5.2 <small>PB</small></b><em>downloaded from the S3 bucket</em></div>
+  <div class="stat"><span>Usage (bytes) · Nov 2026</span><b>5.2 <small>PB</small></b><em>transferred from object stores</em></div>
   <div class="stat"><span>Usage (requests) · Nov 2026</span><b>6.78 <small>B</small></b><em>~2,600 per second, on average</em></div>
 </div>
 
@@ -434,9 +437,7 @@ only: export
 
 # Built-in viewers for <span class="whitespace-nowrap">cloud-native</span> formats
 
-- Source follows <span class="whitespace-nowrap">cloud-native</span> geospatial standards and guides publishers toward best practices
-- Format and structure stay the publisher's choice
-- Format-specific viewers let you see what's in a product before you write code
+Format-specific viewers let you see what's in a product before you write code.
 
 </div>
 

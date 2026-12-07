@@ -66,12 +66,14 @@
     <rect :class="{ hl: highlight === 'bottom' }" x="660" y="282" width="260" height="98" rx="4" fill="#1A2425" stroke="#EFEBEA" stroke-opacity=".14"/>
     <text style="font-size:16px;font-weight:700;text-anchor:middle" x="790" y="312" fill="#EFEBEA">Object storage</text>
     <g style="font-size:12px" fill="#EFEBEA">
-      <rect x="676" y="328" width="72" height="30" rx="3" fill="#243031"/>
-      <text style="text-anchor:middle" x="712" y="347">AWS S3</text>
-      <rect x="754" y="328" width="82" height="30" rx="3" fill="#243031"/>
-      <text style="text-anchor:middle" x="795" y="347">Azure</text>
-      <rect x="842" y="328" width="62" height="30" rx="3" fill="#243031"/>
-      <text style="text-anchor:middle" x="873" y="347">…</text>
+      <rect x="676" y="328" width="64" height="30" rx="3" fill="#243031"/>
+      <text style="text-anchor:middle" x="708" y="347">AWS S3</text>
+      <rect x="746" y="328" width="56" height="30" rx="3" fill="#243031"/>
+      <text style="text-anchor:middle" x="774" y="347">Azure</text>
+      <rect x="808" y="328" width="46" height="30" rx="3" fill="#243031"/>
+      <text style="text-anchor:middle" x="831" y="347">GCS</text>
+      <rect x="860" y="328" width="44" height="30" rx="3" fill="#243031"/>
+      <text style="text-anchor:middle" x="882" y="347">…</text>
     </g>
   </g>
 
