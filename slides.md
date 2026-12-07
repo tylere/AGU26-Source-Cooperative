@@ -591,39 +591,27 @@ only: live
 </div>
 
 ---
+hideLogomark: true
 only: live
 ---
 
-<p class="eyebrow">Security</p>
+<div class="w-[36%]">
 
-# No long-lived keys
+<p class="eyebrow">Bring your own bucket</p>
 
-<div class="grid grid-cols-[1fr_1.6fr] gap-8 mt-4">
-<div>
+# Served from a GCS bucket
 
-- People read data with the cloud tooling they already use
-- Short-lived, scoped credentials are brokered on the fly with **OIDC** and **STS**
-- An STS-like endpoint at `data.source.coop/.sts`
-- ID tokens can come from Source, GitHub, …
-
-<p class="muted mt-4">Easy and safe by default.</p>
+AlphaEarth Foundations Satellite Embedding Dataset, read from its Google Cloud Storage bucket
 
 </div>
-<div>
 
-```yaml
-# GitHub Actions: OIDC → temporary credentials
-- name: Sign in to Source Cooperative as your-org--nightly-sync
-  uses: aws-actions/configure-aws-credentials@v6
-  with:
-    role-to-assume: arn:aws:iam::your-org--nightly-sync:role/FullAccess
-    audience: https://data.source.coop
-    sts-endpoint: https://data.source.coop/.sts
-    aws-region: us-west-2
-```
+<div class="absolute inset-y-0 right-0 w-[60%]" style="color-scheme: light;">
+<LiveDemo class="h-full" src="https://source.coop/tyler/aef-gcs/satellite_embedding/v1/annual/2025/10N/x0fp48lx1cubw8n5n-0000000000-0000000000.tiff" :scale="0.5" url />
+</div>
 
-</div>
-</div>
+<!--
+Bring-your-own-bucket example: the publisher's data stays in their own Google Cloud Storage bucket, and Source serves it with the same viewer, URL and analytics as everything else.
+-->
 
 ---
 hideLogomark: true
