@@ -24,7 +24,7 @@ only: live
 
 # Source Cooperative: Data Publishing at Scale
 
-<p class="muted">Tyler Erickson · CTO, Radiant Earth<br>IN21A-07 · Tuesday, 8 December 2026</p>
+<p class="muted">Tyler Erickson · CTO, Radiant Earth</p>
 
 </div>
 
