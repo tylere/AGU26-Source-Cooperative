@@ -210,6 +210,7 @@ Paraphrasing the Cloud-Native Geospatial guide: cloud storage alone doesn't solv
 
 ---
 layout: center
+only: live
 ---
 
 <blockquote class="pull">
@@ -663,35 +664,6 @@ Convert traditional geospatial datasets into <span class="whitespace-nowrap">clo
 <LiveDemo class="h-full" src="https://www.portolan-sdi.org/" :scale="0.5" url />
 </div>
 
----
-hideLogomark: true
-only: export
----
-
-<div class="w-[36%]">
-
-<p class="eyebrow">Data conversion</p>
-
-# Portolan
-
-Convert traditional geospatial datasets into <span class="whitespace-nowrap">cloud-native</span> geospatial formats
-
-<p class="muted">Project supported by Radiant Earth</p>
-
-<div class="mono text-sm mt-6 flex flex-col gap-2">
-  <a href="https://www.portolan-sdi.org/">portolan-sdi.org</a>
-  <a href="https://github.com/portolan-sdi/portolan-data/issues"><span class="whitespace-nowrap">github.com/portolan-sdi/</span><wbr><span class="whitespace-nowrap">portolan-data/issues</span></a>
-</div>
-
-</div>
-
-<div class="absolute inset-y-0 right-0 w-[60%] overflow-hidden rounded-l" style="border: 1px solid var(--src-line-dark); border-right: 0;">
-  <img src="/stills/portolan-sdi.png?v=2" class="w-full h-full object-cover object-left-top" alt="Portolan website home page" />
-</div>
-
-<!--
-Still of portolan-sdi.org in light mode (public/stills/portolan-sdi.png), captured Dec 6, 2026 at the live slide's page size.
--->
 
 ---
 hideLogomark: true
@@ -764,7 +736,6 @@ hideLogomark: true
 <div class="takeaways">
   <div><h3>Data users</h3><p>Access more than 16 PB of public data products on Source Cooperative</p></div>
   <div><h3>Data producers</h3><p>Reach out if you want to publish new datasets</p></div>
-  <div><h3>Portolan</h3><p>Convert traditional geospatial data to <span class="whitespace-nowrap">cloud-native</span> geospatial formats</p></div>
 </div>
 
 </div>
