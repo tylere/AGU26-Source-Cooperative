@@ -1,6 +1,6 @@
 ---
 theme: default
-title: 'Source Cooperative: Making Petabyte-Scale Open Data Findable, Accessible, and Durable for Science'
+title: 'Source Cooperative: Data Publishing at Scale'
 info: AGU Annual Meeting 2026 · IN21A-07 · Tyler Erickson, Radiant Earth
 colorSchema: dark
 transition: fade
@@ -22,7 +22,7 @@ only: live
 
 <p class="eyebrow">AGU Annual Meeting 2026</p>
 
-# Source Cooperative: Making Petabyte-Scale Open Data Findable, Accessible, and Durable for Science
+# Source Cooperative: Data Publishing at Scale
 
 <p class="muted">Tyler Erickson · CTO, Radiant Earth<br>IN21A-07 · Tuesday, 8 December 2026</p>
 
@@ -59,7 +59,7 @@ only: export
 
 <p class="eyebrow">AGU Annual Meeting 2026</p>
 
-# Source Cooperative: Making Petabyte-Scale Open Data Findable, Accessible, and Durable for Science
+# Source Cooperative: Data Publishing at Scale
 
 <p class="muted">Tyler Erickson · CTO, Radiant Earth<br>IN21A-07 · Tuesday, 8 December 2026</p>
 
@@ -72,47 +72,12 @@ only: export
 </div>
 
 ---
+hideLogomark: true
+only: live
+---
 
-<div class="flex items-baseline gap-6">
-
-<!-- Shift the logo so its wordmark baseline, not the logomark's bottom, sits on the title's baseline. -->
-<img src="/re-logo-horizontal-efebea.svg" class="w-56" style="transform: translateY(15%)" alt="Radiant Earth" />
-
-<h1 class="whitespace-nowrap" style="font-size: 2rem">supports geospatial data science</h1>
-
-</div>
-
-<div class="grid grid-cols-2 gap-6 mt-2">
-<div class="card">
-
-<p class="eyebrow">Community</p>
-
-### <span class="whitespace-nowrap">Cloud-Native</span> Geospatial Forum
-
-<p class="muted">Practitioners converging on shared formats and practices.</p>
-
-- In-person events and development sprints
-- Webinars and meetings
-- Blog and newsletter
-- Members' Slack
-- Fiscal sponsorship for community projects
-
-</div>
-<div class="card">
-
-<p class="eyebrow">Infrastructure</p>
-
-### Source Cooperative
-
-<p class="muted">A durable home for publishing data products.</p>
-
-<!-- Hidden for now:
-- A data publishing service we build and operate
-- Vendor-neutral, open source
-- For data of any kind, at any scale
--->
-
-</div>
+<div class="absolute inset-0">
+<LiveDemo src="https://radiant.earth/" :bar="false" :scale="0.64" />
 </div>
 
 <!--
@@ -122,25 +87,62 @@ only: export
 
 ---
 hideLogomark: true
+only: export
+---
+
+<img src="/stills/radiant-earth.png" class="absolute inset-0 w-full h-full object-cover object-top" alt="Radiant Earth home page: Source Cooperative and CNG initiatives" />
+
+<!--
+- RE is a small nonprofit.
+- 2 main activities.
+- Still of radiant.earth above Our Blog (public/stills/radiant-earth.png), captured Dec 6, 2026 at the live slide framing.
+-->
+
+---
+hideLogomark: true
+---
+
+<div class="w-[52%]">
+
+<p class="eyebrow">The problem</p>
+
+# You are a scientist that created an important dataset.
+
+<h1 class="mt-8">How do you share it?</h1>
+
+</div>
+
+<figure class="absolute inset-y-0 right-14 my-auto h-fit flex flex-col items-center gap-2">
+  <img src="/xkcd-949-file-transfer.png" class="h-[440px] rounded bg-white p-2" alt="xkcd 949, File Transfer: a person on the phone runs through email, FTP, web hosting, file-sharing sites and Dropbox before learning the cousin just drove over with a USB drive" />
+  <figcaption class="mono text-[.6rem] opacity-70">xkcd #949 “File Transfer” by Randall Munroe · CC BY-NC 2.5 · xkcd.com/949</figcaption>
+</figure>
+
+<!--
+Comic: https://xkcd.com/949/ (Sep 2011), image saved to public/xkcd-949-file-transfer.png. License CC BY-NC 2.5 (xkcd.com/license.html): attribution required, non-commercial use.
+-->
+
+---
+hideLogomark: true
 ---
 
 <div class="w-[36%]">
 
-<p class="eyebrow">The problem</p>
+<p class="eyebrow">The how</p>
 
 # <span class="whitespace-nowrap">Cloud-native</span> formats tackle the *how*.
-
-Read just what you need, in place, over HTTP. No download-everything-first.
 
 <div class="formats">
   <span>COG</span><span>Zarr</span><span>GeoParquet</span><span>STAC</span>
   <span>COPC</span><span>FlatGeobuf</span><span>PMTiles</span>
 </div>
 
+<blockquote class="friends">“Friends don't let friends download large datasets”</blockquote>
+
 </div>
 
 <div class="absolute inset-y-0 right-0 w-[60%] overflow-hidden rounded-l" style="border: 1px solid var(--src-line-dark); border-right: 0;">
-  <img src="/AGU_cloud_native.png" class="w-full h-full object-cover object-left-top" alt="AGU26 planner search results for cloud-native" />
+  <!-- The negative margin (a % of the width) crops the browser bar off the top of the screenshot. -->
+  <img src="/AGU_cloud_native.png" class="block w-full" style="margin-top: -9.7%;" alt="AGU26 planner search results for cloud-native" />
 </div>
 
 <style>
@@ -149,6 +151,7 @@ Read just what you need, in place, over HTTP. No download-everything-first.
   font-family: var(--src-mono); font-size: .9rem; padding: .3rem .7rem;
   border: 1px solid var(--src-line-dark); border-radius: 3px; background: var(--src-ink-2);
 }
+.friends { margin-top: 1.75rem; padding-left: 1rem; border-left: 3px solid var(--src-line-dark); font-size: 1.25rem; font-style: italic; line-height: 1.35; }
 </style>
 
 <!--
@@ -157,55 +160,7 @@ The AGU26 planner, searched for "cloud-native" (public/AGU_cloud_native.png).
 
 ---
 
-<p class="eyebrow">CNG is accessible</p>
-
-# Plain HTTP. Read only what you need.
-
-<div class="grid grid-cols-[1fr_1.6fr] gap-8 mt-4">
-<div>
-
-- Data is reachable over plain HTTP(S), or as S3 through `data.source.coop`
-- Metadata is kept separate from the data
-- Clients read only the bytes they need — no bespoke tooling
-
-</div>
-<div>
-
-```sql
--- DuckDB, straight over HTTPS
-SELECT count(*)
-FROM 'https://data.source.coop/giswqs/nwi/wetlands/AK_Wetlands.parquet';
--- 1649192
-```
-
-```python
-# Python: GeoPandas, straight over HTTPS
-import geopandas as gpd
-
-gdf = gpd.read_parquet(
-    "https://data.source.coop/giswqs/nwi/wetlands/DC_Wetlands.parquet")
-gdf.groupby("WETLAND_TYPE").ACRES.sum()
-# Riverine  7718.0 ...
-```
-
-```bash
-# Or any S3 tool, anonymously
-aws s3 ls --no-sign-request \
-  --endpoint-url https://data.source.coop \
-  s3://giswqs/nwi/wetlands/
-```
-
-</div>
-</div>
-
-<!--
-The DuckDB and aws commands were run against the live service while drafting (Oct 26, 2026).
-The Python example was run Dec 6, 2026; it needs geopandas, pyarrow, fsspec and aiohttp. DC totals: Riverine 7,718 acres, Freshwater Forested/Shrub 2,205, Lake 542, Freshwater Emergent 392, Freshwater Pond 235.
--->
-
----
-
-<p class="eyebrow">The problem</p>
+<p class="eyebrow">Findable</p>
 
 # <span class="whitespace-nowrap">Cloud-native</span> formats tackle the *how*. <span class="where-pause">What about the *where*?</span>
 
@@ -296,7 +251,7 @@ only: live
 <DemoReel class="h-full" :demos="[
   { label: 'source.coop', src: 'https://source.coop/', scale: 0.5 },
   { label: 'Data.gov archive', src: 'https://source.coop/harvard-lil/gov-data', scale: 0.5 },
-  { label: 'Smithsonian', src: 'https://source.coop/harvard-lil/smithsonian-open-access', scale: 0.5 },
+  { label: 'Smithsonian', src: 'https://source.coop/harvard-lil/smithsonian-open-access/3d/002f2567-7384-4027-9b99-bcb7a7e6361e/USNM153798_cranium_-400-150k-1024-low-nondraco.glb', scale: 0.5 },
 ]" />
 </div>
 
@@ -329,6 +284,54 @@ Still of source.coop/harvard-lil/gov-data in light mode (public/stills/data-gov-
 
 ---
 
+<p class="eyebrow">CNG is accessible</p>
+
+# Plain HTTP. Read only what you need.
+
+<div class="grid grid-cols-[1fr_1.6fr] gap-8 mt-4">
+<div>
+
+- Data is reachable over plain HTTP(S), or as S3 through `data.source.coop`
+- Metadata is kept separate from the data
+- Clients read only the bytes they need — no bespoke tooling
+
+</div>
+<div>
+
+```sql
+-- DuckDB, straight over HTTPS
+SELECT count(*)
+FROM 'https://data.source.coop/giswqs/nwi/wetlands/AK_Wetlands.parquet';
+-- 1649192
+```
+
+```python
+# Python: GeoPandas, straight over HTTPS
+import geopandas as gpd
+
+gdf = gpd.read_parquet(
+    "https://data.source.coop/giswqs/nwi/wetlands/DC_Wetlands.parquet")
+gdf.groupby("WETLAND_TYPE").ACRES.sum()
+# Riverine  7718.0 ...
+```
+
+```bash
+# Or any S3 tool, anonymously
+aws s3 ls --no-sign-request \
+  --endpoint-url https://data.source.coop \
+  s3://giswqs/nwi/wetlands/
+```
+
+</div>
+</div>
+
+<!--
+The DuckDB and aws commands were run against the live service while drafting (Oct 26, 2026).
+The Python example was run Dec 6, 2026; it needs geopandas, pyarrow, fsspec and aiohttp. DC totals: Riverine 7,718 acres, Freshwater Forested/Shrub 2,205, Lake 542, Freshwater Emergent 392, Freshwater Pond 235.
+-->
+
+---
+
 <p class="eyebrow">About Source Cooperative</p>
 
 # Source stats
@@ -336,41 +339,43 @@ Still of source.coop/harvard-lil/gov-data in light mode (public/stills/data-gov-
 <div class="stats">
   <h3>Curated to publish</h3>
   <div class="stat"><span>Storage</span><b>120 <small>TB</small></b><em>Azure Blob Storage · via AI for Earth</em></div>
-  <div class="stat"><span>Storage</span><b>11.7 <small>PB</small></b><em>AWS S3 · via AWS Open Data Program</em></div>
+  <div class="stat"><span>Storage</span><b>16.7 <small>PB</small></b><em>AWS S3 · via AWS Open Data Program</em></div>
   <h3>Open to consume</h3>
-  <div class="stat"><span>Usage (bytes) · Sep 2026</span><b>3.4 <small>PB</small></b><em>downloaded from the S3 bucket</em></div>
-  <div class="stat"><span>Usage (requests) · Sep 2026</span><b>2.72 <small>B</small></b><em>~1,050 per second, on average</em></div>
+  <div class="stat"><span>Usage (bytes) · Nov 2026</span><b>5.2 <small>PB</small></b><em>downloaded from the S3 bucket</em></div>
+  <div class="stat"><span>Usage (requests) · Nov 2026</span><b>6.78 <small>B</small></b><em>~2,600 per second, on average</em></div>
 </div>
 
 <p class="muted mt-4 text-sm">Anyone can read. Approved organizations publish — today, mostly scientific data publishers.</p>
 
 <style>
 .stats { margin-top: 1.25rem; display: grid; grid-template-columns: max-content repeat(2, minmax(0, 1fr)); gap: .75rem; align-items: center; }
-.stats h3 { margin: 0; font-size: 1.1rem; line-height: 1.3; }
+.stats h3 { margin: 0; font-size: 1.3rem; line-height: 1.3; }
 .stat {
-  display: flex; flex-direction: column; gap: .35rem;
+  display: flex; flex-direction: column; justify-content: center; gap: .35rem; align-self: stretch;
   background: var(--src-ink-2); border: 1px solid var(--src-line-dark); border-radius: 4px; padding: .9rem 1rem;
 }
-.stat span { color: var(--src-mute-on-dark); font-family: var(--src-mono); font-size: .62rem; text-transform: uppercase; letter-spacing: .06em; }
-.stat b { font-family: var(--src-mono); font-size: 2rem; font-weight: 400; line-height: 1.05; letter-spacing: -.02em; }
-.stat b small { font-size: 1rem; }
-.stat em { font-style: normal; font-family: var(--src-mono); font-size: .6rem; line-height: 1.4; color: var(--src-mute-on-dark); }
+.stat span { color: var(--src-mute-on-dark); font-family: var(--src-mono); font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; }
+.stat b { font-family: var(--src-mono); font-size: 2.6rem; font-weight: 400; line-height: 1.05; letter-spacing: -.02em; }
+.stat b small { font-size: 1.25rem; }
+.stat em { font-style: normal; font-family: var(--src-mono); font-size: .8rem; line-height: 1.4; color: var(--src-mute-on-dark); }
 </style>
 
 <!--
-AWS storage and usage: ops-source/source-analytics/stats-latest.yml (pulled 2026-10-01).
-Storage: CloudWatch BucketSizeBytes, all storage classes, primary bucket us-west-2.opendata.source.coop, 2026-09-30 (11.72 PB). Excludes regional replicas and federated / bring-your-own-bucket data.
-Usage: CloudWatch for the same bucket, September 2026 (latest full month): 2,720,521,828 requests (GET+HEAD+LIST+errors, 23% 4xx); 3,424 TB BytesDownloaded, which includes free same-region transfer (billed egress 2,758 TB).
-September 2026 was the second-highest month for requests (July: 3.32B) and the highest for egress.
+AWS storage and usage: ops-source/source-analytics/stats-auto.yml and reports/monthly/2611-source-monthly.md (generated 2026-12-03).
+Storage: CloudWatch BucketSizeBytes, all storage classes, primary bucket us-west-2.opendata.source.coop, 2026-12-01 (16.70 PB; 2.21B objects). Excludes regional replicas and federated / bring-your-own-bucket data.
+Usage: CloudWatch for the same bucket, November 2026 (latest full month): 6,782,669,268 requests (GET+HEAD+LIST+errors, 3.2% 4xx); 5,194 TB BytesDownloaded, which includes free same-region transfer (billed internet egress ~3.77 PB).
+vs October 2026: requests +47% (4.63B), egress −15% (6.13 PB). Previous slide version used September (2.72B requests, 3.4 PB).
 TODO: the Azure number is still from Anthony's CNG 2026 deck (early Oct 2026); the catalog covers only the AWS bucket.
 -->
 
 ---
-layout: full
----
+
+<p class="eyebrow">Through data.source.coop</p>
+
+# Daily requests, last 28 days
 
 <!-- clip-path trims a strip of stray text captured along the screenshot's bottom edge. -->
-<img src="/source_stats.png" class="absolute inset-0 m-auto max-w-full max-h-full" style="clip-path: inset(0 0 0.7% 0)" alt="Daily requests to Source Cooperative, stacked by product, Nov 6 to Dec 3 2026" />
+<img src="/source_stats.png" class="absolute inset-x-0 bottom-4 mx-auto h-[370px]" style="clip-path: inset(0 0 0.7% 0)" alt="Daily requests to Source Cooperative, stacked by product, Nov 6 to Dec 3 2026" />
 
 <!--
 Source analytics, daily requests by product
@@ -435,7 +440,10 @@ only: export
 
 </div>
 
-<img src="/zarr_viewer.png" class="absolute top-1/2 -translate-y-1/2 right-0 w-[60%]" alt="Source Cooperative's Zarr viewer showing an HRRR forecast of precipitable water" />
+<!-- The negative margin (a % of the width) crops the demo tab bar off the top of the screenshot. -->
+<div class="absolute top-1/2 -translate-y-1/2 right-0 w-[60%] overflow-hidden" style="aspect-ratio: 1886 / 1664;">
+  <img src="/zarr_viewer.png" class="block w-full" style="margin-top: -5.3%;" alt="Source Cooperative's Zarr viewer showing an HRRR forecast of precipitable water" />
+</div>
 
 <!--
 Each of these is a dataset you could use in a demo tomorrow.
@@ -497,6 +505,7 @@ From Anthony's proxy-rewrite slides. Bursty traffic: 20 to 5000 RPS.
 
 ---
 hideLogomark: true
+only: live
 ---
 
 <div class="w-[36%]">
@@ -516,11 +525,44 @@ Publishers want to know:
 </div>
 
 <div class="absolute inset-y-0 right-0 w-[60%]" style="color-scheme: light;">
-<DemoReel class="h-full" :demos="[
-  { label: 'Summary', src: 'https://ui.source.coop/iframe.html?id=features-product-page-analytics-usagepanel--high-volume&viewMode=story&globals=appearance%3Alight', scale: 0.6 },
-  { label: 'Detailed', src: 'https://ui.source.coop/iframe.html?id=features-product-page-analytics-productanalyticsview--default&viewMode=story&globals=appearance%3Alight', scale: 0.6 },
-]" />
+<LiveDemo class="h-full" src="https://source.coop/tge-labs/aef" :scale="0.5" url />
 </div>
+
+<!--
+AlphaEarth Foundations Satellite Embedding Dataset (tge-labs/aef): the Analytics card is bottom right.
+-->
+
+---
+hideLogomark: true
+only: export
+---
+
+<div class="w-[36%]">
+
+<p class="eyebrow">For publishers</p>
+
+# Know who uses your data
+
+Publishers want to know:
+
+- How many people use my product?
+- Where are they?
+- Which parts are they reading?
+
+<p class="muted mt-4">The proxy logs each request; analytics run on Cloudflare Workers Analytics Engine.</p>
+
+<p class="mono text-sm mt-4">source.coop/tge-labs/aef</p>
+
+</div>
+
+<figure class="absolute inset-y-0 right-14 my-auto h-fit flex flex-col items-center gap-2">
+  <img src="/stills/aef-analytics.png" class="h-[400px] rounded" alt="Analytics card for the AlphaEarth Foundations Satellite Embedding Dataset on Source Cooperative: requests, data served and countries over 28 days" />
+  <figcaption class="mono text-xs opacity-70">AlphaEarth Foundations Satellite Embedding Dataset · 28 days</figcaption>
+</figure>
+
+<!--
+Still of the Analytics card on source.coop/tge-labs/aef (public/stills/aef-analytics.png), captured Dec 6, 2026: 226,576,960 requests, 346 TB served, 88 countries, Nov 10 to Dec 7, 2026.
+-->
 
 ---
 hideLogomark: true
@@ -731,7 +773,7 @@ hideLogomark: true
 # Takeaways
 
 <div class="takeaways">
-  <div><h3>Data users</h3><p>Access more than 10 PB of public data products on Source Cooperative</p></div>
+  <div><h3>Data users</h3><p>Access more than 16 PB of public data products on Source Cooperative</p></div>
   <div><h3>Data producers</h3><p>Reach out if you want to publish new datasets</p></div>
   <div><h3>Portolan</h3><p>Convert traditional geospatial data to <span class="whitespace-nowrap">cloud-native</span> geospatial formats</p></div>
 </div>
